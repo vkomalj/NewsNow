@@ -1,0 +1,91 @@
+/* @tailwind base;
+@tailwind components;
+@tailwind utilities; */
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Rubik:ital,wght@0,300..900;1,300..900&display=swap');
+
+@import "tailwindcss";
+
+
+
+@theme {
+    /* Font Family */
+    --font-sans: "Inter", "Rubik", sans-serif;
+
+    /* Basic Colors */
+    --color-black: #000000;
+    --color-white: #FFFFFF;
+
+    /* Text / UI Colors */
+    --color-title: #E8F5E9;
+    --color-text: #A8D5BA;
+    --color-text-light: #1A1A1A;
+    --color-border: #2D5A47;
+
+    /* Danger */
+    --color-danger: #FF6B6B;
+    --color-danger-500: #8B4545;
+    --color-danger-50: #331A1A;
+
+    /* Success */
+    --color-success: #52C77A;
+    --color-success-500: #2D6F47;
+    --color-success-50: #1A3D2B;
+
+    /* Warning */
+    --color-warning: #FF9D4F;
+    --color-warning-50: #3D2614;
+
+    /* Primary */
+    --color-primary: #4ECDC4;
+    --color-primary-50: #1A4D4A;
+
+    /* Secondary */
+    --color-secondary: #81C995;
+    --color-secondary-50: #2D5A3F;
+
+    /* Ternary */
+    --color-ternary: #10B981;
+    --color-ternary-50: #1A4D36;
+
+    /* Main Palette */
+    --color-main-50: #0d3b2680;
+    --color-main-100: #1B4D3F;
+    --color-main-200: #2D6F5A;
+    --color-main-300: #3D9970;
+    --color-main-400: #52C77A;
+    --color-main-500: #64D483;
+    --color-main-600: #81C995;
+    --color-main-700: #A8D5BA;
+    --color-main-800: #0F2818;
+    --color-main-900: #051a0f;
+    --color-accent: var(--country-accent, #52C77A);
+}
+
+* {
+    @apply box-border;
+}
+
+body {
+    @apply bg-[#0a1f14] font-sans min-h-screen;
+}
+
+button {
+    @apply font-sans cursor-pointer;
+}
+
+.container {
+    @apply max-w-7xl mx-auto px-5;
+}
+
+.button {
+    @apply inline-flex transition-all duration-300 cursor-pointer relative gap-2 items-center bg-linear-to-br from-main-400 to-main-600 text-white text-sm md:text-base leading-6 font-bold px-5 py-2.5 rounded-full shadow-md hover:from-main-500 hover:to-main-700 hover:shadow-lg hover:scale-[1.02] active:scale-[0.98] whitespace-nowrap overflow-hidden;
+}
+
+.button span {
+    @apply inline-flex items-center gap-2 relative z-10 text-white font-semibold text-sm md:text-base;
+}
+
+.button svg,
+.button img {
+    @apply w-5 h-5;
+}
